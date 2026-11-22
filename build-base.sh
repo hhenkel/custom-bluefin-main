@@ -15,7 +15,6 @@ EOF
 rpm-ostree install netbird-ui
 
 
-RUN mkdir -p /nix && \
-    chmod +x /usr/libexec/setup-nix-subvol.sh && \
-    systemctl enable nix-subvol-setup.service
-
+mkdir -p /nix && \
+chmod +x /usr/libexec/setup-nix-subvol.sh && \
+systemctl enable nix-subvol-setup.service
