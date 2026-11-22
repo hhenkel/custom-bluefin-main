@@ -1,0 +1,14 @@
+[Unit]
+Description=Ensure /var/nix Btrfs subvolume exists
+DefaultDependencies=no
+After=var.mount
+Before=nix.mount local-fs.target
+ConditionPathIsMountPoint=/var
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/setup-nix-subvol.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=local-fs.target
