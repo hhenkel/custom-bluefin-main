@@ -8,7 +8,6 @@ COPY build-base.sh /tmp/build-base.sh
 RUN chmod +x /tmp/build-base.sh &&\
     /tmp/build-base.sh && \
     dnf5 clean all && \
-    ostree container commit
 RUN bootc container lint
 
 # ==========================================
@@ -21,7 +20,6 @@ RUN chmod +x /tmp/build-niri.sh && \
     /tmp/build-niri.sh && \
     rm -f /tmp/build-niri.sh && \
     dnf5 clean all && \
-    ostree container commit
 RUN bootc container lint
 
 # ==========================================
@@ -34,5 +32,4 @@ RUN chmod +x /tmp/build-hyprland.sh && \
     /tmp/build-hyprland.sh && \
     rm -f /tmp/build-hyprland.sh && \
     dnf5 clean all && \
-    ostree container commit
 RUN bootc container lint
