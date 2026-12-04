@@ -7,5 +7,4 @@ COPY setup-nix-subvol.sh /usr/libexec/setup-nix-subvol.sh
 RUN chmod +x /tmp/build-base.sh &&\
     /tmp/build-base.sh && \
     dnf5 clean all && \
-    ostree container commit
 RUN bootc container lint
