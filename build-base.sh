@@ -13,7 +13,7 @@ repo_gpgcheck=1
 EOF
 
 dnf5 install -y systemd-journal-remote crun-krun
-dnf5 install -y --setopt=tsflags=noscripts netbird
+dnf5 install -y --setopt=tsflags=noscripts netbird-ui
 
 chmod 0600 /etc/sysconfig/netbird
 /usr/bin/netbird service install || true
