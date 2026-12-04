@@ -29,4 +29,4 @@ mkdir -p /nix && \
 chmod +x /usr/libexec/setup-nix-subvol.sh && \
 systemctl enable nix-subvol-setup.service
 
-dnf install nix-daemon.noarch
+dnf install -y nix-daemon.noarch
