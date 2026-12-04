@@ -12,7 +12,7 @@ gpgkey=https://pkgs.netbird.io/yum/repodata/repomd.xml.key
 repo_gpgcheck=1
 EOF
 
-dnf5 install -y systemd-journal-remote
+dnf5 install -y systemd-journal-remote crun-krun
 dnf5 install -y --setopt=tsflags=noscripts netbird
 
 chmod 0600 /etc/sysconfig/netbird
